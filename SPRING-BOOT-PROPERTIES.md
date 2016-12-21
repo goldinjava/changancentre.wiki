@@ -2,7 +2,7 @@
 
 
 ######========CORE PROPERTIES===========
-
+```
 #SPRING CONFIG (ConfigFileApplicationListener)
 
 
@@ -401,3 +401,4 @@ shell.auth.spring.roles=
 
 #GIT INFO
 spring.git.properties= # resource ref to generated git info properties file
+```
